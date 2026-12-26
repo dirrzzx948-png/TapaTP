@@ -1,15 +1,13 @@
-Universal Script Teleport
+# Universal Script Teleport
 
-""Reviewed on ScriptBlox" (https://scriptblox.com/badge/Universal-Script-Teleport-244628)" (https://scriptblox.com/script/Universal-Script-Teleport-244628)
+[![Reviewed on ScriptBlox](https://scriptblox.com/badge/Universal-Script-Teleport-244628)](https://scriptblox.com/script/Universal-Script-Teleport-244628)
 
-A Roblox teleport script designed to make teleporting easier and more convenient.
+A Roblox teleport executor script designed to make teleporting easier and more convenient.
 
-ScriptBlox
+## ScriptBlox
 
-This script has been reviewed on ScriptBlox.
+[View Script on ScriptBlox](https://scriptblox.com/script/Universal-Script-Teleport-244628)
 
-"View on ScriptBlox" (https://scriptblox.com/script/Universal-Script-Teleport-244628)
+## Credits
 
-Credits
-
-Created by dirrzzx948-png.
+Created by **dirrzzx948-png**.
