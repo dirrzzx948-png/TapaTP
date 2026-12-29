@@ -1,17 +1,21 @@
-Universal Script Teleport
+# Universal Script Teleport
 
-""Reviewed on ScriptBlox" (https://scriptblox.com/badge/Universal-Script-Teleport-244628)" (https://scriptblox.com/script/Universal-Script-Teleport-244628)
+[![Reviewed on ScriptBlox](https://scriptblox.com/badge/Universal-Script-Teleport-244628)](https://scriptblox.com/script/Universal-Script-Teleport-244628)
 
 A Roblox teleport executor script designed to make teleporting easier and more convenient.
 
-ScriptBlox
+---
 
-"View Script on ScriptBlox" (https://scriptblox.com/script/Universal-Script-Teleport-244628)
+## ScriptBlox
 
-RScripts Profile
+[View Script on ScriptBlox](https://scriptblox.com/script/Universal-Script-Teleport-244628)
 
-"Inconmu_ht2" (https://rscripts.net/api/embed/user/Inconmu_ht2?theme=dark)
+## RScripts Profile
 
-Credits
+[![RScripts Profile](https://rscripts.net/api/embed/user/Inconmu_ht2?theme=dark)](https://rscripts.net/user/Inconmu_ht2)
 
-Created by dirrzzx948-png.
+---
+
+## Credits
+
+Created by **dirrzzx948-png**.
