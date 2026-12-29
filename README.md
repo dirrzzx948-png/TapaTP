@@ -1,35 +1,45 @@
-TapaTP — Universal Script Teleport
+# TapaTP | Universal Script Teleport
 
-""Reviewed on ScriptBlox" (https://scriptblox.com/badge/Universal-Script-Teleport-244628)" (https://scriptblox.com/script/Universal-Script-Teleport-244628)
+[![Reviewed on ScriptBlox](https://scriptblox.com/badge/Universal-Script-Teleport-244628)](https://scriptblox.com/script/Universal-Script-Teleport-244628)
 
-TapaTP is a Roblox utility script designed to provide convenient teleportation and additional in-game interface features.
+A Roblox utility script designed to make teleportation easier with a modern interface and convenient features.
 
-About TapaTP
+## About
 
-TapaTP focuses on making Roblox gameplay more convenient through a user-friendly interface and useful utilities.
+TapaTP is a Roblox script focused on teleportation utilities, player information, and interface customization.
 
-Features
+## Features
 
-- Universal Teleport — Convenient teleportation functionality.
-- Player Menu — Player information interface.
-- Radar — Player radar utilities, including name copying.
-- Modern UI — Clean and user-friendly interface.
-- Custom Animations — Smooth interface animations.
+- Universal Teleport
+- Player Menu
+- Player Health Display
+- Radar System
+- Copy Player Name
+- Modern User Interface
+- Smooth UI Animations
+- Responsive Interface
 
-ScriptBlox
+## Script Information
 
-View the script and its information on ScriptBlox:
+| Information | Details |
+|---|---|
+| Project | TapaTP |
+| Platform | Roblox |
+| Script Type | Utility |
+| Developer | dirrzzx948-png |
 
-"Universal Script Teleport" (https://scriptblox.com/script/Universal-Script-Teleport-244628)
+## ScriptBlox
 
-RScripts Profile
+[View TapaTP on ScriptBlox](https://scriptblox.com/script/Universal-Script-Teleport-244628)
 
-""RScripts Profile" (https://rscripts.net/api/embed/user/Inconmu_ht2?theme=dark)" (https://rscripts.net/api/embed/user/Inconmu_ht2?theme=dark)
+## RScripts Profile
 
-Credits
+![RScripts Profile](https://rscripts.net/api/embed/user/Inconmu_ht2?theme=dark)
 
-Created and maintained by dirrzzx948-png.
+## Credits
+
+Created and maintained by **dirrzzx948-png**.
 
 ---
 
-* TapaTP — Making Roblox utilities more convenient.*
+*TapaTP — Universal Script Teleport.*
